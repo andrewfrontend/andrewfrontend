@@ -1,5 +1,13 @@
 # 💫 About Me:
-I am currently working on my final year project building a service booking app for Blantyre labour office, I am studying Computing with information systems at the university of Greenwich
+([Past chat][1])([Past chat][2])([Past chat][3])([Past chat][4])
+
+Hi, I’m Andrew a Malawi-based Software developer who loves building practical, user-friendly software. I work across **frontend (React/Next.js, TypeScript, Tailwind)**, **backend APIs/auth**, and **databases (PostgreSQL/Prisma, SQL/NoSQL)**, and I also tinker with **Flutter/Firebase** for mobile apps. These days I’m focused on shipping real projects (like marketplace and service-booking ideas), writing clean, well-documented code, and learning fast by building. Open to **full-stack/frontend/backend** opportunities and collaborations, especially products that solve real problems in Africa and beyond.
+
+[1]: https://chatgpt.com/c/68bed67a-22d4-8321-99a5-7fb8aec98ab7 "Advice for job market"
+[2]: https://chatgpt.com/c/693fc0d9-a048-8326-a865-aee2670f81f8 "LinkedIn headline writing"
+[3]: https://chatgpt.com/c/672895bd-b60c-800b-82b9-3f6d90b3dbf2 "ICT Assistant Interview Preparation"
+[4]: https://chatgpt.com/c/694c1598-a958-8328-ab01-e4754728d708 "Greeting and Exploration"
+
 
 
 ## 🌐 Socials:
